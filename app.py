@@ -1,4 +1,4 @@
-from devonnic_sentinel.main import main
+from devonic_sentinel.main import main
 
 
 if __name__ == "__main__":

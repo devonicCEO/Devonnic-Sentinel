@@ -42,7 +42,7 @@ class NetworkSnapshot:
     total_upload_gb: float
 
 
-APP_NAME = "Devonnic System Sentinel"
+APP_NAME = "Devonic System Sentinel"
 REFRESH_INTERVAL_SECONDS = 1.0
 LOG_HISTORY_LIMIT = 14
 
@@ -134,7 +134,7 @@ class SecurityLogStream:
 
 
 def make_banner(theme: SentinelTheme) -> Panel:
-    title = Text("DEVONNIC SYSTEM SENTINEL", style=f"bold {theme.primary}")
+    title = Text("DEVONIC SYSTEM SENTINEL", style=f"bold {theme.primary}")
     subtitle = Text("7/24 Siber İzleme Arayüzü", style=theme.success)
     block = Align.center(Text(BANNER, style=f"bold {theme.primary}"))
     return Panel(

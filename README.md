@@ -1,4 +1,4 @@
-# Devonnic System Sentinel
+# Devonic System Sentinel
 
 Canlı sistem metrikleri ve ağ telemetrisi sunan, terminal tabanlı bir izleme aracı.
 
@@ -24,7 +24,7 @@ python app.py
 ## Proje Yapısı
 
 - `app.py` – giriş noktası
-- `devonnic_sentinel/main.py` – dashboard ve izleme mantığı
+- `devonic_sentinel/main.py` – dashboard ve izleme mantığı
 
 ## Lisans
 
